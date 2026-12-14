@@ -1,4 +1,4 @@
-Copyright (c) 2026, mnheia
+Copyright (c) 2026 Mnheia
 
 # docker-tools
 Small Bash utilities for Docker maintenance and cleanup.
